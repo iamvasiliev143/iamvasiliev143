@@ -26,10 +26,3 @@ I use **Claude Code**, **OpenAI Codex**, and the **Claude API**, with **MCP** to
 - **40% less** file processing time after rebuilding an S3 upload pipeline.
 
 [LinkedIn](https://www.linkedin.com/in/iamvasiliev143/) · [Email](mailto:iamvasiliev143@gmail.com)
-
-<details>
-<summary>GitHub activity</summary>
-
-[![Mykhailo’s GitHub stats](https://github-readme-stats.vercel.app/api?username=iamvasiliev143&theme=dark&show_icons=true&hide=issues,contribs)](https://github.com/iamvasiliev143)
-
-</details>
